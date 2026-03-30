@@ -2,6 +2,7 @@
 
 ![img.png](img.png)
 ## What Was Accomplished
+![img_1.png](img_1.png)
 The project has been successfully set up with a sleek, modern UI and a robust Python/Flask backend.
 
 1. **Project Environment Setting:**
