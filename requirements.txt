@@ -1,0 +1,4 @@
+Flask==3.0.3
+openai==1.23.2
+pymysql==1.1.0
+python-dotenv==1.0.1
